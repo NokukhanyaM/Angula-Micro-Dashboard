@@ -1,0 +1,6 @@
+{
+
+  "balance-mfe": "http://localhost:4202/remoteEntry.json",
+  "withdraw-mfe": "http://localhost:4201/remoteEntry.json",
+  "deposit-mfe": "http://localhost:4203/remoteEntry.json"
+}

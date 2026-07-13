@@ -1,0 +1,49 @@
+<div class="dashboard-container">
+
+  <!-- Notice 'isSidebarOpen' here has no parentheses () -->
+  <aside [class.sidebar-open]="isSidebarOpen" [class.sidebar-closed]="!isSidebarOpen" class="sidebar">
+
+
+    <nav class="sidebar-nav">
+      <button routerLink="/available-balance" routerLinkActive="active-link" [routerLinkActiveOptions]="{exact: true}" class="nav-button">
+        <i class="bi bi-wallet2 nav-icon"></i>
+        <span *ngIf="isSidebarOpen" class="nav-label">Balance</span>
+      </button>
+
+      <button routerLink="/withdraw" routerLinkActive="active-link" class="nav-button">
+        <i class="bi bi-cash-stack nav-icon"></i>
+        <span *ngIf="isSidebarOpen" class="nav-label">Withdraw</span>
+      </button>
+
+      <button routerLink="/deposit" routerLinkActive="active-link" class="nav-button">
+       <i class="bi bi-piggy-bank nav-icon"></i>
+        <span *ngIf="isSidebarOpen" class="nav-label">Deposit</span>
+      </button>
+
+      <button class="nav-button logout-button">
+        <i class="bi bi-box-arrow-right nav-icon"></i>
+        <span *ngIf="isSidebarOpen" class="nav-label">Logout</span>
+      </button>
+    </nav>
+  </aside>
+
+  <div class="main-window">
+    <header class="top-navbar">
+      <button (click)="toggleSidebar()" class="menu-toggle-btn">
+        <span *ngIf="isSidebarOpen">✕</span>
+        <span *ngIf="!isSidebarOpen">☰</span>
+      </button>
+
+      <div class = "navbar-center">
+        <span class="greeting-text">Good Day,</span>
+      </div>
+
+    </header>
+
+    <main class="content-canvas">
+      <div class="canvas-inner">
+        <router-outlet></router-outlet>
+      </div>
+    </main>
+  </div>
+</div>
