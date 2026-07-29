@@ -11,6 +11,10 @@
     "skipLibCheck": true,
     "isolatedModules": true,
     "experimentalDecorators": true,
+    "paths": {
+      "shared-auth": ["./projects/shared-auth/src/public-api.ts"],
+      "shared-ui": ["./dist/shared-ui"]
+    },
     "importHelpers": true,
     "target": "ES2022",
     "module": "preserve"
@@ -52,6 +56,18 @@
     },
     {
       "path": "./projects/deposit-mfe/tsconfig.spec.json"
+    },
+    {
+      "path": "./projects/shared-auth/tsconfig.lib.json"
+    },
+    {
+      "path": "./projects/shared-auth/tsconfig.spec.json"
+    },
+    {
+      "path": "./projects/shared-ui/tsconfig.lib.json"
+    },
+    {
+      "path": "./projects/shared-ui/tsconfig.spec.json"
     }
   ]
 }

@@ -212,3 +212,24 @@
   padding: 30px;
   box-shadow: 0 10px 30px rgba(0,0,0,0.08);
 }
+
+.global-toast {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  padding: 16px 24px;
+  border-radius: 12px;
+  color: #ffffff;
+  font-weight: 600;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  z-index: 9999;
+  animation: slideIn 0.2s ease-out;
+}
+.toast-error { background-color: #ef4444; }
+.toast-success { background-color: #10b981; }
+
+@keyframes slideIn {
+  from { transform: translateY(100px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+

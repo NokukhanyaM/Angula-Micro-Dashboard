@@ -5,14 +5,14 @@
     <div class="form-group">
       <label>Amount</label>
       <input
-        type="number"
+        type="number" [(ngModel)]="amount"
         placeholder="Enter amount"
         class="form-control">
     </div>
 
     <div class="button-container">
-      <button class="deposit-btn">
-        Deposit
+      <button (click)="deposit()" class="deposit-btn">
+         Confirm Deposit
       </button>
     </div>
 

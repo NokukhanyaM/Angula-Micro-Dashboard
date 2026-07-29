@@ -1,19 +1,27 @@
 <div class="withdraw-container">
   <div class="withdraw-card">
-   <h2>Withdraw Funds</h2>
 
-  <div class="form-group">
-    <label>Amount</label>
-    <input
-      type="number"
-      placeholder="Enter amount"
-      class="form-control">
+    <h2>Withdraw Funds</h2>
+
+    <div class="form-group">
+      <label>Amount</label>
+
+      <input
+        type="number"
+        placeholder="Enter amount"
+        class="form-control"
+        [(ngModel)]="amount">
     </div>
 
     <div class="button-container">
-    <button class="withdraw-btn">
-      Withdraw
-    </button>
+      <button
+        class="withdraw-btn"
+        (click)="withdraw()">
+
+        Withdraw
+
+      </button>
     </div>
 
-    </div></div>
+  </div>
+</div>

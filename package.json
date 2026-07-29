@@ -7,10 +7,17 @@
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
+
     "start:shell": "ng serve dashboard-shell --port 4200",
     "start:balance": "ng serve balance-mfe --port 4202",
     "start:deposit": "ng serve deposit-mfe --port 4203",
     "start:withdraw": "ng serve withdraw-mfe --port 4201",
+
+    "build:shell": "ng build dashboard-shell",
+    "build:balance": "ng build balance-mfe",
+    "build:deposit": "ng build deposit-mfe",
+    "build:withdraw": "ng build withdraw-mfe",
+
     "start:all": "concurrently --kill-others --names \"SHELL,BALANCE,DEPOSIT,WITHDRAW\" -c \"blue,green,magenta,cyan\" \"npm run start:shell\" \"npm run start:balance\" \"npm run start:deposit\" \"npm run start:withdraw\""
   },
   "private": true,
@@ -23,11 +30,14 @@
     "@angular/forms": "^21.2.0",
     "@angular/platform-browser": "^21.2.0",
     "@angular/router": "^21.2.0",
+    "@ngxpert/hot-toast": "^6.4.0",
     "@softarc/native-federation-node": "^3.3.4",
     "bootstrap": "^5.3.8",
     "bootstrap-icons": "^1.13.1",
     "es-module-shims": "^1.5.12",
+    "ngx-toastr": "^20.0.5",
     "rxjs": "~7.8.0",
+    "toastify-js": "^1.12.0",
     "tslib": "^2.3.0"
   },
   "devDependencies": {
@@ -36,8 +46,10 @@
     "@angular/build": "^21.2.18",
     "@angular/cli": "^21.2.11",
     "@angular/compiler-cli": "^21.2.0",
+    "@types/toastify-js": "^1.12.4",
     "concurrently": "^8.2.2",
     "jsdom": "^28.0.0",
+    "ng-packagr": "^21.2.0",
     "prettier": "^3.8.1",
     "typescript": "~5.9.2",
     "vitest": "^4.0.8"
