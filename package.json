@@ -7,17 +7,14 @@
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
-
     "start:shell": "ng serve dashboard-shell --port 4200",
     "start:balance": "ng serve balance-mfe --port 4202",
     "start:deposit": "ng serve deposit-mfe --port 4203",
     "start:withdraw": "ng serve withdraw-mfe --port 4201",
-
     "build:shell": "ng build dashboard-shell",
     "build:balance": "ng build balance-mfe",
     "build:deposit": "ng build deposit-mfe",
     "build:withdraw": "ng build withdraw-mfe",
-
     "start:all": "concurrently --kill-others --names \"SHELL,BALANCE,DEPOSIT,WITHDRAW\" -c \"blue,green,magenta,cyan\" \"npm run start:shell\" \"npm run start:balance\" \"npm run start:deposit\" \"npm run start:withdraw\""
   },
   "private": true,
@@ -35,6 +32,7 @@
     "bootstrap": "^5.3.8",
     "bootstrap-icons": "^1.13.1",
     "es-module-shims": "^1.5.12",
+    "http-server": "^14.1.1",
     "ngx-toastr": "^20.0.5",
     "rxjs": "~7.8.0",
     "toastify-js": "^1.12.0",

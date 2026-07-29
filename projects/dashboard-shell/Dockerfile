@@ -1,24 +1,23 @@
-#Start with the official Node.js image
+# Start with the official Node.js image
 FROM node:20
 
-#Set working directory to /app
+# Set working directory
 WORKDIR /app
 
-#Copy package.json and package-lock.json
+# Copy package files
 COPY package*.json ./
 
-#Install Dependencies
-RUN npm install
+# Install dependencies
+RUN npm install --legacy-peer-deps
 
-#Copy the rest of the application files
+# Copy application files
 COPY . .
 
-RUN npm run build:shell
+# Build Angular shell
+RUN npx ng build dashboard-shell
 
-#Expose port
+# Expose port
 EXPOSE 4200
 
-#Start the application
-CMD ["npx", "http-server", "dist/dashboard-shell/browser", "-p", "4200"]
-
-
+# Start app
+CMD ["npx", "http-server", "dist/dashboard-shell", "-p", "4200"]
