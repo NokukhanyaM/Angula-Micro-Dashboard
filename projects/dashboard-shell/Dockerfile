@@ -1,5 +1,5 @@
 #Start with the official Node.js image
-FROM node:22 AS build
+FROM node:20 AS build
 
 #Set working directory to /app
 WORKDIR /app
