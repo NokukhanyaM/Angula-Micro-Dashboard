@@ -19,6 +19,6 @@ RUN npm run build:shell
 EXPOSE 4200
 
 #Start the application
-MD ["npx", "http-server", "dist/dashboard-shell/browser", "-p", "4200"]
+CMD ["npx", "http-server", "dist/dashboard-shell/browser", "-p", "4200"]
 
 
